@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baclink Projesi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <h1  id="show-modal"> Backlink Ekle</h1>
+
+    <div class="container" id="backlinks-container"></div>
+
+    <div class="modal-container" id="modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 id="show-modal">Baclink Ekle</h3>
+                <i class="fa-solid fa-xmark" id="close-modal"></i>
+            </div>
+            <div class="modal-content">
+
+                <form id="backlink-form">
+                    <div class="form-group">
+                        <label id="modal-label">Website Adı</label>
+                        <input name="modal-input" type="text" id="website-name">
+                    </div>
+                    <div class="form-group">
+                        <label id="modal-label">Website Adresi</label>
+                        <input name="modal-input" type="text" id="modal-url">
+                    </div>
+                    <button type="submit">Kaydet</button>
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
